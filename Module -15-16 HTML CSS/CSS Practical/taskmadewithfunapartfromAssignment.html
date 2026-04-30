@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Web Page</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #4b6cb7, #182848);
+    color: white;
+  }
+
+  .nav-links a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .nav-links a:hover {
+    color: #ffcc00;
+  }
+
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    color: gray;
+  }
+
+  /* CARDS */
+  .container {
+    display: flex;
+    gap: 20px;
+    padding: 20px 40px;
+  }
+
+  .card {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 15px;
+  }
+
+  .price {
+    color: green;
+    font-weight: bold;
+  }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background: #182848;
+    color: white;
+    margin-top: 20px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+
+    .container {
+      flex-direction: column;
+      padding: 15px;
+    }
+
+    .navbar {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 24px;
+    }
+  }
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h2>FoodZone</h2>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Delicious Food Delivered Fast</h1>
+  <p>Fresh meals, made with love ❤️</p>
+</div>
+
+<!-- CARDS -->
+<div class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1604908177522-040f4b8f3a7d" alt="">
+    <div class="card-content">
+      <h3>Paneer Shawarma</h3>
+      <p class="price">₹120</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1625944525533-473f8a7c2c2c" alt="">
+    <div class="card-content">
+      <h3>Paneer Wrap</h3>
+      <p class="price">₹140</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086" alt="">
+    <div class="card-content">
+      <h3>Paneer Taco</h3>
+      <p class="price">₹150</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 FoodZone | All Rights Reserved
+</div>
+
+</body>
+</html>
